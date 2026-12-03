@@ -126,7 +126,7 @@ In both examples, multiple HVAC systems can be applied.
 
 <summary><strong>Example 1</strong></summary>
 
-# District in Karlsruhe
+# District in Karlsruhe, Germany
 
 This example models the **Bergwald** district (48.9723° N, 8.4648° E), which contains **241 buildings**.
 
@@ -251,7 +251,7 @@ https://energyplus.net/assets/nrel_custom/pdfs/pdfs_v26.1.0/InputOutputReference
 
 <summary><strong>Example 2</strong></summary>
 
-# District in Heidelberg
+# District in Heidelberg, Germany
 
 This example models a district in the southern area of Heidelberg (49.37386° N, 8.68910° E), containing **58 buildings**.
 
